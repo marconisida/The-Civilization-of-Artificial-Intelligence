@@ -2,7 +2,7 @@
 
 What survives when agents change?
 
-Marco Nisida   ·   Nisida Tech   ·   Exploratory preprint   ·   25 December 2026
+Marco Nisida and Fausto Augusto Nisida · Nisida Tech   ·   Exploratory preprint   ·   25 December 2026
 
 A simulated reader bought six episodes of a story over ten rounds. Before the last purchase, the buyer asked to hear the ending from a child’s point of view. The next installment supplied it. The buyer returned. What had persisted between rounds was a relationship with a history.
 
@@ -94,6 +94,8 @@ Earlier studies explored simulated social interaction [1] and cumulative skills 
 [1] J. S. Park et al. (2023). Generative Agents: Interactive Simulacra of Human Behavior. https://arxiv.org/abs/2304.03442
 
 [2] G. Wang et al. (2023). Voyager: An Open-Ended Embodied Agent with Large Language Models. https://arxiv.org/abs/2305.16291
+
+Suggested citation — Nisida, M., & Nisida, F. A. (2026). *The Civilization of Artificial Intelligence* (Version 1.0). Zenodo. https://doi.org/10.5281/zenodo.25622605
 
 [Full text (PDF)](Agent-Civilization-v1.0.pdf) · [Aggregate observations](observations.csv)
 
